@@ -1,5 +1,5 @@
 ## Hello!
-My name is Greg, I work in C.
+I'm Greg, I work in C/C++.
 
 I like keeping things small, simple, and fast.
 When I write software, I try to use these ideals to make my C code readable.
